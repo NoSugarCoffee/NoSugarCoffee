@@ -1,0 +1,31 @@
+scripts/render-self-intro.sh
+  s_7e38c8b0cbeffa::t_695895a4108969 7-11
+README.md
+  s_7e38c8b0cbeffa::t_717773c1b3cc13 6
+  s_7e38c8b0cbeffa::t_c7cd8d9ea829fe 19-20
+  s_7e38c8b0cbeffa::t_695895a4108969 42-43
+self-intro.hyperframes.html
+  s_7e38c8b0cbeffa::t_937fc0cab48880 6,14,20-23,54,56-59
+  s_7e38c8b0cbeffa::t_e12060a11b8f82 3-5,7-8,11,42-48,62,78,85-88,90-94,97-100
+  s_7e38c8b0cbeffa::t_695895a4108969 9-10,12-13,15-19,24-26,35-36,49-53,61,73,79,82,89,95
+  s_7e38c8b0cbeffa::t_717773c1b3cc13 27-34,63-64,66-71,96
+  s_7e38c8b0cbeffa::t_700200ce5596ec 37-41,74-77,80
+scripts/check-self-intro.js
+  s_7e38c8b0cbeffa::t_937fc0cab48880 16-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.54-trip",
+  "base_commit_sha": "c8104df6c3d7b2e9ef3b222a6ec6ea4df9ba2c94",
+  "prompts": {},
+  "sessions": {
+    "s_7e38c8b0cbeffa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23201-a067-7b72-8894-04c1295bd024",
+        "model": "gpt-6.2-astra"
+      },
+      "human_author": "NoSugarCoffee <25247325+NoSugarCoffee@users.noreply.github.com>"
+    }
+  }
+}
