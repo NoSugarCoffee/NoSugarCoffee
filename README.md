@@ -3,7 +3,7 @@
 <h1 align="center">Hi there 👋 I'm NoSugarCoffee</h1>
 
 <p align="center">
-  <img src="self-intro.gif" width="600" alt="Self intro"/>
+  <img src="self-intro.gif" width="600" alt="Hi, I’m NoSugarCoffee. I write Go and Java and created Tietou (铁头), a character in my illustrations. I build CI/CD tools, blog about using Nix on Linux and macOS, and write a guide to building an agent in Go."/>
 </p>
 
 <p align="center">
@@ -16,8 +16,8 @@ Software engineer specializing in **CI/CD pipelines** and **engineering efficien
 
 - 💻 Primary languages: **Golang** and **Java**
 - 🔧 Expertise: CI/CD, DevOps, automation, and infrastructure
-- 🌱 Currently exploring: AI Agents and RAG (Retrieval-Augmented Generation)
-- 📝 Sharing knowledge on my [Personal Blog](https://nosugarcoffee.github.io/)
+- 🌱 Currently exploring: AI agents and RAG. I’m writing [Building an Agent from Scratch in Go](https://nosugarcoffee.github.io/agent-from-zero/), a Chinese-language guide featuring [Tietou (铁头)](https://github.com/NoSugarCoffee/tietou-illustrations), a character I created.
+- 📝 On my [Personal Blog](https://nosugarcoffee.github.io/), I write about AI coding tools and using [Nix](https://github.com/NoSugarCoffee/dotnix) on Linux and macOS.
 - 💬 Ask me about: CI/CD best practices, pipeline optimization, or backend development
 
 ## 🛠️ Tech Stack
@@ -39,5 +39,7 @@ Software engineer specializing in **CI/CD pipelines** and **engineering efficien
 
 ![contribute](https://github.com/NoSugarCoffee/NoSugarCoffee/blob/output/github-contribution-grid-snake.svg)
 
-> Self intro source: [`self-intro.hyperframes.html`](./self-intro.hyperframes.html) — render with `npm run render`
+> [Tietou (铁头) illustrations](https://github.com/NoSugarCoffee/tietou-illustrations) © NoSugarCoffee.
+>
+> Self intro source: [`self-intro.hyperframes.html`](./self-intro.hyperframes.html) — regenerate the GIF and MP4 with `npm run render` (requires FFmpeg)
 
